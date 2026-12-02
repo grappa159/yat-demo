@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="680" viewBox="0 0 720 680" preserveAspectRatio="none" fill="none">
+  <defs>
+    <path id="star" d="M0-12Q2-2 12 0Q2 2 0 12Q-2 2-12 0Q-2-2 0-12Z"/>
+    <path id="diamond" d="M0-5 5 0 0 5-5 0Z"/>
+    <g id="corner">
+      <path d="M0 29V0H29M7 20V7H20"/>
+      <path d="M0 13 13 0M0 20 20 0"/>
+    </g>
+    <g id="sprig">
+      <path d="M0 66C1 44-1 20-6 0M0 59C-8 43-19 35-30 30C-25 46-16 54 0 59ZM0 49C8 32 19 25 29 20C24 37 15 45 0 49ZM-2 32C-7 19-16 12-24 8C-21 20-14 28-2 32ZM-3 23C1 12 8 6 16 2C14 14 6 21-3 23Z"/>
+    </g>
+  </defs>
+  <g stroke="#AA9268" stroke-width="1">
+    <rect x="22.5" y="22.5" width="675" height="635" opacity=".8"/>
+    <path d="M75 41h570l34 34v530l-34 34H75l-34-34V75Z" opacity=".52"/>
+    <use href="#corner" transform="translate(22.5 22.5)"/>
+    <use href="#corner" transform="translate(697.5 22.5) scale(-1 1)"/>
+    <use href="#corner" transform="translate(22.5 657.5) scale(1 -1)"/>
+    <use href="#corner" transform="translate(697.5 657.5) scale(-1 -1)"/>
+    <path d="M360 100c107 53 198 127 198 240S467 527 360 580C253 527 162 453 162 340s91-187 198-240Z" opacity=".65"/>
+    <path d="M360 122c95 48 183 120 183 218s-88 170-183 218c-95-48-183-120-183-218s88-170 183-218Z" opacity=".36"/>
+    <path d="M360 86v28m0 452v28M117 340h53m380 0h53" opacity=".85"/>
+    <path d="M275 69h67m36 0h67M279 610h41m80 0h41" opacity=".55"/>
+    <path d="M78 246v66m0 56v66m564-188v66m0 56v66" opacity=".6"/>
+    <use href="#diamond" transform="translate(78 340)"/>
+    <use href="#diamond" transform="translate(642 340)"/>
+    <use href="#diamond" transform="translate(360 100)"/>
+    <use href="#diamond" transform="translate(360 580)"/>
+    <use href="#sprig" transform="translate(119 179) rotate(-35)"/>
+    <use href="#sprig" transform="translate(601 179) scale(-1 1) rotate(-35)"/>
+    <use href="#sprig" transform="translate(119 501) scale(1 -1) rotate(-35)"/>
+    <use href="#sprig" transform="translate(601 501) scale(-1 -1) rotate(-35)"/>
+  </g>
+  <g fill="#AA9268">
+    <use href="#star" transform="translate(360 69)"/>
+    <use href="#star" transform="translate(123 340) scale(.8)"/>
+    <use href="#star" transform="translate(597 340) scale(.8)"/>
+    <use href="#star" transform="translate(208 158) scale(.55)"/>
+    <use href="#star" transform="translate(512 158) scale(.55)"/>
+    <use href="#star" transform="translate(208 522) scale(.55)"/>
+    <use href="#star" transform="translate(512 522) scale(.55)"/>
+    <circle cx="232" cy="145" r="1.5"/><circle cx="488" cy="145" r="1.5"/>
+    <circle cx="232" cy="535" r="1.5"/><circle cx="488" cy="535" r="1.5"/>
+  </g>
+</svg>

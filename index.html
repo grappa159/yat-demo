@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F3EDE1">
+  <meta name="description" content="«яТь» — литературный рестобар в историческом центре Самары. Русская кухня, коктейли по мотивам сказок, лекции и книжные клубы. Демоверсия.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>яТь — литературный рестобар в Самаре</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/cormorant-garamond-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./assets/site.css">
+  <script src="./assets/site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="wordmark" href="#top" aria-label="яТь — на главную">яТь<span aria-hidden="true">✦</span></a>
+      <button class="nav-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Меню сайта" hidden><span></span><span></span></button>
+      <nav class="site-nav" id="main-nav" aria-label="Основная навигация">
+        <a href="#about">О заведении</a>
+        <a href="#menu">Меню</a>
+        <a href="#events">Афиша</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="button button-primary header-book" href="#booking">Забронировать стол</a>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-label">Литературный рестобар <span></span> Самара</p>
+        <h1 id="hero-title">яТь</h1>
+        <p class="hero-tagline">Сказки для взрослых</p>
+        <p class="hero-description">Русская кухня, коктейли по мотивам сказок и разговоры о книгах в историческом центре Самары.</p>
+        <div class="hero-links">
+          <a class="button button-primary" href="#booking">Забронировать стол</a>
+          <a class="text-link" href="#menu">Открыть меню</a>
+        </div>
+      </div>
+      <div class="cover" aria-hidden="true">
+        <img class="cover-ornament" src="./assets/cover.svg" alt="" width="720" height="680" fetchpriority="high">
+        <span class="cover-letter">Ѣ</span>
+        <span class="cover-caption">Из старой азбуки</span>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="shell section-grid reveal">
+        <div>
+          <p class="eyebrow"><span class="ornament" aria-hidden="true">✦</span> О заведении</p>
+          <h2 id="about-title">За столом<br> с русской сказкой</h2>
+        </div>
+        <div class="about-copy">
+          <p class="dropcap">В «яТь» знакомые сюжеты продолжаются за столом. Кухня по-своему прочитывает русские блюда, а барная карта устроена как сборник сказок. У каждого напитка своя история, от Аленького цветочка до Жар-птицы.</p>
+          <p>Здесь проходят лекции о литературе и встречи книжных клубов. Сюда можно прийти на ужин, а остаться за разговором о книге.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="shell reveal">
+        <div class="section-heading menu-heading">
+          <div>
+            <p class="eyebrow"><span class="ornament" aria-hidden="true">✦</span> Кухня и бар</p>
+            <h2 id="menu-title">Меню</h2>
+          </div>
+          <a class="text-link" href="https://t.me/yat_smr/14">Полное меню в Telegram</a>
+        </div>
+        <div class="filters" role="group" aria-label="Категории меню" hidden>
+          <button type="button" data-filter="kitchen" aria-pressed="true" aria-controls="menu-kitchen">Кухня</button>
+          <button type="button" data-filter="bar" aria-pressed="false" aria-controls="menu-bar">Барная карта</button>
+          <button type="button" data-filter="desserts" aria-pressed="false" aria-controls="menu-desserts">Десерты</button>
+        </div>
+        <p class="visually-hidden" id="menu-status" role="status"></p>
+        <div class="menu-book" id="dish-list">
+          <section class="menu-panel" data-category="kitchen" id="menu-kitchen" aria-labelledby="kitchen-title">
+            <h3 class="panel-title" id="kitchen-title">Кухня</h3>
+            <ul class="dish-grid">
+              <li class="dish"><h4>Хлеб и паштет</h4><span class="price">410 ₽</span><p>Ржаной тост с паштетом из курицы.</p></li>
+              <li class="dish"><h4>Щука речная</h4><span class="price">690 ₽</span><p>Щучья котлета с картофелем.</p></li>
+              <li class="dish"><h4>Куры крылья</h4><span class="price">690 ₽</span><p>Куриные крылья с вишнёвым барбекю.</p></li>
+              <li class="dish"><h4>Картофь под сыром</h4><span class="price">490 ₽</span><p>Картофель, грибы, бекон и сыр.</p></li>
+            </ul>
+          </section>
+          <section class="menu-panel" data-category="bar" id="menu-bar" aria-labelledby="bar-title">
+            <h3 class="panel-title" id="bar-title">Барная карта</h3>
+            <ul class="dish-grid">
+              <li class="dish"><h4>Перстень</h4><span class="price">690 ₽</span><p>Коктейль с цитрусовыми и жасмином.</p></li>
+              <li class="dish"><h4>Серый волк</h4><span class="price">650 ₽</span><p>Коктейль с нотами кофе и гречки.</p></li>
+              <li class="dish"><h4>Жар-птица</h4><span class="price">750 ₽</span><p>Коктейль с квасом, корицей и чёрным чаем.</p></li>
+              <li class="dish"><h4>Настенькины самоцветы</h4><span class="price">850 ₽</span><p>Авторский коктейль с цитрусовыми нотами.</p></li>
+            </ul>
+          </section>
+          <section class="menu-panel" data-category="desserts" id="menu-desserts" aria-labelledby="desserts-title">
+            <h3 class="panel-title" id="desserts-title">Десерты</h3>
+            <ul class="dish-grid">
+              <li class="dish"><h4>Печено яблоко</h4><span class="price">490 ₽</span><p>Печёное яблоко со сметанным кремом и орехом.</p></li>
+              <li class="dish"><h4>Сладость шоколадная</h4><span class="price">590 ₽</span><p>Шоколадный фондан с мороженым и вишнёвым соусом.</p></li>
+            </ul>
+          </section>
+        </div>
+        <p class="menu-note">Избранные позиции. Актуальный состав и цены уточняйте в меню заведения.</p>
+      </div>
+    </section>
+
+    <section class="section events" id="events" aria-labelledby="events-title">
+      <div class="shell reveal">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="ornament" aria-hidden="true">✦</span> Литературная программа</p>
+            <h2 id="events-title">Афиша</h2>
+          </div>
+          <a class="text-link" href="https://t.me/yat_smr">Все анонсы в Telegram</a>
+        </div>
+        <div class="event-list">
+          <article class="event" data-until="2026-12-07T00:00:00+04:00">
+            <time class="event-date" datetime="2026-12-06T19:00:00+04:00"><b>06</b><span>декабря<br>19:00</span></time>
+            <div class="event-copy">
+              <p class="event-type">Лекция · Вход свободный · 16+</p>
+              <h3>Отечественная «таинственная» повесть</h3>
+              <p>Константин Поздняков о загадочных сюжетах, тревожных совпадениях и «уютных ужасах» в русской литературе.</p>
+            </div>
+            <a class="text-link event-link" href="https://t.me/yat_smr/55" aria-label="Анонс лекции о таинственной повести">Смотреть анонс</a>
+          </article>
+          <article class="event" data-until="2026-12-10T21:00:00+04:00">
+            <time class="event-date" datetime="2026-12-10T18:30:00+04:00"><b>10</b><span>декабря<br>18:30</span></time>
+            <div class="event-copy">
+              <p class="event-type">Поэтический вечер · 12+</p>
+              <h3>Сказки для взрослых девочек</h3>
+              <p>«Стихограм трио» читает стихи о любви и сбывшихся желаниях и рассказывает сказки, которых не было в детстве.</p>
+            </div>
+            <a class="text-link event-link" href="https://afisha.nethouse.ru/event/skazzki" aria-label="Анонс вечера «Сказки для взрослых девочек»">Смотреть анонс</a>
+          </article>
+        </div>
+        <p class="events-empty" hidden>Ближайшие события заведение публикует в Telegram.</p>
+      </div>
+    </section>
+
+    <section class="section booking" id="booking" aria-labelledby="booking-title">
+      <div class="shell section-grid reveal">
+        <div>
+          <p class="eyebrow"><span class="ornament" aria-hidden="true">✦</span> Бронирование</p>
+          <h2 id="booking-title">Стол на вечер</h2>
+          <p class="booking-intro">Выберите удобное время и свяжитесь с рестобаром, чтобы уточнить наличие столов.</p>
+        </div>
+        <div class="booking-card">
+          <form id="booking-form" aria-describedby="booking-note" hidden>
+            <div class="fields">
+              <label for="visit-date">Дата<input type="date" id="visit-date" required></label>
+              <label for="visit-time">Время<input type="time" id="visit-time" required></label>
+              <label for="visit-guests">Гостей<select id="visit-guests" required>
+                <option value="" selected disabled>Выбрать</option>
+                <option value="1">1 гость</option>
+                <option value="2">2 гостя</option>
+                <option value="3">3 гостя</option>
+                <option value="4">4 гостя</option>
+                <option value="5">5 гостей</option>
+                <option value="6">6 гостей</option>
+                <option value="7">7 гостей</option>
+                <option value="8+">8 и более гостей</option>
+              </select></label>
+            </div>
+            <button type="submit" class="button button-primary">Забронировать</button>
+          </form>
+          <p class="booking-note" id="booking-note">Местное время Самары. Демо-форма работает без отправки данных. Стол можно забронировать по телефону.</p>
+          <div class="booking-result" id="booking-result" hidden>
+            <p id="booking-summary" tabindex="-1"></p>
+            <a class="text-link" href="tel:+79674974878">Позвонить в «яТь»</a>
+          </div>
+          <noscript><a class="text-link" href="tel:+79674974878">Позвонить в «яТь»</a></noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contacts" id="contacts">
+    <div class="shell">
+      <div class="section-heading contact-heading">
+        <div>
+          <p class="eyebrow"><span class="ornament" aria-hidden="true">✦</span> Контакты</p>
+          <h2>До встречи в «яТь»</h2>
+        </div>
+        <a class="button button-outline" href="https://yandex.ru/maps/?mode=routes&amp;rtext=~%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D0%BE%D0%B3%D0%B2%D0%B0%D1%80%D0%B4%D0%B5%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2063">Построить маршрут</a>
+      </div>
+      <address class="contact-grid">
+        <div><h3>Адрес</h3><p>Самара, ул. Молодогвардейская, 63</p></div>
+        <div><h3>Часы работы</h3><p>Чт и вс · 16:00–02:00<br>Пт и сб · 16:00–04:00</p></div>
+        <div><h3>Связь</h3><p><a href="tel:+79674974878">+7 967 497-48-78</a><br><a href="https://t.me/yat_smr">Telegram</a></p></div>
+      </address>
+      <div class="footer-end">
+        <a class="wordmark" href="#top" aria-label="яТь — наверх">яТь<span aria-hidden="true">✦</span></a>
+        <small>Неофициальная демонстрационная версия</small>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
